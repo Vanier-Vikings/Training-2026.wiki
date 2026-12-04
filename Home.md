@@ -13,5 +13,5 @@ Not documented yet: Intake, Shooter, Spindexer.
 ## Code layout
 
 - Robot code: `src/main/java/frc/robot/`
-- Subsystems: `src/main/java/frc/robot/subsystems/`
+- Subsystems: `src/main/java/frc/robot/Subsystems/` (one folder per subsystem)
 - Deploy files (swerve JSON config): `src/main/deploy/`
